@@ -3,12 +3,6 @@ docs/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
-.DS_Store
 .env
 .kaggle/
 kaggle.json
-access_token
-data/*
-!data/raw/
-data/raw/*
-!data/raw/.gitkeep
