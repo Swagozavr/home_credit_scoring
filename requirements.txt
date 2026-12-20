@@ -8,3 +8,5 @@ jupyterlab==4.6.6
 xgboost==3.4.1
 catboost==1.2.10
 optuna==5.0.0
+shap==0.54.1
+lime==0.2.0.1
